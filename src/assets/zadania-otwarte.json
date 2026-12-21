@@ -264,7 +264,6 @@
     "tresc": "Rozważamy wszystkie walce, w których suma średnicy podstawy walca i wysokości walca jest równa 10. Niech \\(P(r)\\) oznacza pole powierzchni bocznej takiego walca w zależności od promienia \\(r\\) podstawy walca.\n\nWyznacz wzór i dziedzinę funkcji \\(P\\) zmiennej \\(r\\).\n\nOblicz promień \\(r\\) podstawy tego z rozważanych walców, którego pole powierzchni bocznej jest największe. Zapisz obliczenia."
   },
   {
-    "id": "z0050",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -312,7 +311,6 @@
     }
   },
   {
-    "id": "z0023",
     "typ": "zadanie_maturalne",
     "rok": 2025,
     "miesiac": "sierpień",
