@@ -2,17 +2,26 @@ import Latex from "react-latex-next";
 import openTasks from "../../assets/zadania-otwarte.json";
 import { useState } from "react";
 import Dzialy from "../Dzialy";
+import { useSearchParams } from "react-router";
+import shuffleFisherYates from "../../utils/shuffleFisherYates";
 
 export default function OpenTask() {
   const [selected, setSelected] = useState([]);
+  const [searchParams] = useSearchParams();
+  const dzial = searchParams.get("dzial");
 
   function pickRandom3() {
-    setSelected(openTasks.sort(() => Math.random() - 0.5).slice(0, 18));
+    const zadania = dzial
+      ? openTasks.filter((zadanie) =>
+          zadanie.dzialy.includes(dzial.toLocaleLowerCase()),
+        )
+      : openTasks;
+    setSelected(shuffleFisherYates(zadania).slice(0, 3));
   }
 
   return (
     <main>
-      <Dzialy className="dzial-zadania-otwarte" />
+      <Dzialy className="dzial-zadania" />
       <p>Tutaj przećwiczysz rozwiązywanie zadań otwartych.</p>
       <p>
         Jeśli interesuje Cię konkretny temat zaznacz jeden z działów powyżej.
