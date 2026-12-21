@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Londrina+Shadow&family=Quicksand:wght@300..700&display=swap");
+
+:root {
+  --color-sage: #a8c9b0;
+  --color-powder-blue: #afc9df;
+  --color-vanilla: #f3e5c8;
+  --color-lavender: #d8c6e8;
+  --color-butter-yellow: #f2d58a;
+
+  --font-title: "Londrina Shadow", sans-serif;
+  --font-text: "Lato", sans-serif;
+  --font-text-2: "Quicksand", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  font-family: var(--font-text-2);
+}
+
+header {
+  background-color: var(--color-sage);
+  width: 100%;
+  font-size: 2em;
+}
+
+nav {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 0.3em;
+  padding: 0.3em 0.3em;
+}
+
+.nav-link {
+  color: black;
+  margin: 0;
+  display: flex;
+  align-items: center;
+}
+
+.nav-icon {
+  margin: 0;
+}
+
+.active {
+  color: gray;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}

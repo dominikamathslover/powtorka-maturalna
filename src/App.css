@@ -1,0 +1,214 @@
+.answers,
+.questions {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  padding: 0.5em 3em;
+}
+
+.questions {
+  gap: 1em;
+}
+
+.btn {
+  width: 90%;
+  background-color: black;
+  color: white;
+  font-weight: 700;
+  border: 0;
+  padding: 1em 0em;
+  margin: 0.2em;
+}
+
+h2,
+.btn {
+  font-family: var(--font-text);
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.btn:hover {
+  background-color: gray;
+}
+
+.answers {
+  gap: 0.4em;
+}
+
+.answer {
+  margin: 0 auto;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 1em;
+  padding: 0.7em;
+  background-color: var(--color-vanilla);
+  border-radius: 0.5em;
+  width: 60%;
+  box-shadow: 2px 2px 1px rgba(250, 128, 114, 0.566);
+  min-width: 250px;
+  font-size: 0.8em;
+  transition: all 0.2s ease;
+}
+
+.katex .root {
+  font-size: 0.7em;
+  position: relative;
+  left: 0.7em;
+  top: -0.2em;
+}
+
+/* .katex .mfrac {
+  line-height: 3;
+} */
+
+.answer input {
+  position: absolute;
+  opacity: 0;
+}
+
+.answer:hover {
+  background-color: var(--color-butter-yellow);
+  cursor: pointer;
+  padding: 0.6em;
+}
+
+.answer-letter {
+  width: 2em;
+  height: 2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.5em;
+  background: var(--color-butter-yellow);
+  font-weight: 600;
+}
+
+.answer:has(input:checked),
+.true-false:has(input:checked) {
+  border-color: black;
+  background: var(--color-sage);
+  box-shadow: 0 2px 4px rgba(120, 90, 40, 0.2);
+}
+
+.answer:has(input:checked) .answer-letter {
+  background: #4c7255c2;
+  color: white;
+}
+
+.answer-text {
+  font-size: 1em;
+}
+
+.stwierdzenia {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.true-false {
+  width: 100%;
+  min-width: 150px;
+}
+
+.zadanie-otwarte {
+  margin: 0 auto;
+  text-align: left;
+  padding: 1em;
+  width: 80%;
+}
+
+.zadanie-otwarte,
+.questions {
+  white-space: pre-wrap;
+  line-height: 1.6;
+}
+
+.dzialy,
+.poziomy {
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap balance;
+  width: 80%;
+}
+
+.dzial,
+.poziom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dzial-zadania-otwarte {
+  width: 100px;
+  font-size: 0.5em;
+  padding: 0.5em;
+  margin: 0;
+  border-radius: 1em;
+}
+
+.dzial-zadania-otwarte h3 {
+  margin: 0;
+}
+
+.dzial-home,
+.poziom {
+  height: 100px;
+  padding: 0.5em;
+  border-radius: 1em;
+  font-size: 0.9em;
+  font-weight: 800;
+}
+
+.dzial-home {
+  width: 170px;
+}
+
+.poziom {
+  width: 140px;
+}
+
+.dzial-home:hover,
+.poziom:hover,
+.dzial-zadania-otwarte:hover {
+  background-color: var(--color-powder-blue);
+  color: white;
+  text-shadow: 1px 1px 0px black;
+}
+
+.dzial-home:hover,
+.poziom:hover {
+  font-size: 1.2rem;
+}
+
+.long-title:hover {
+  font-size: 0.8rem;
+}
+
+.home-title {
+  margin: 1.3em auto 0.7em;
+}
+
+.numer-zadania {
+  font-family: var(--font-text);
+  margin-bottom: 0.5em;
+  font-size: 1.5em;
+}
+
+.katex .rlap > .inner {
+  position: absolute;
+  top: 0em;
+  left: 0;
+}
+
+.img-tresc-zadania {
+  max-width: 80%;
+  max-height: 300px;
+  margin: 1em auto;
+}
+
+.img-container {
+  text-align: center;
+}
