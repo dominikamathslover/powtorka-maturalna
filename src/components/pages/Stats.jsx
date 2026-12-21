@@ -3,22 +3,30 @@ import { useContext } from "react";
 
 export default function Stats() {
   const { results, dispatch } = useContext(ResultsContext);
-  const iloscPoprawnych = results
-    .map((res) => res.score)
-    .reduce((total, a) => total + a, 0);
-  const iloscWszystkich = results
-    .map((res) => res.total)
-    .reduce((total, a) => total + a, 0);
+
+  const iloscPoprawnych = results.reduce((suma, r) => suma + r.score, 0);
+  const iloscWszystkich = results.reduce((suma, r) => suma + r.total, 0);
 
   return (
     <main>
       {results.length !== 0 ? (
         <>
           <h2>Wyniki testów</h2>
-          {results.map((res, idx) => (
-            <p key={idx}>
-              {res.score}/{res.total}
-            </p>
+          {[...results].reverse().map((res) => (
+            <div className="stats-wyniki-testow">
+              <span key={res.id}>
+                {new Date(res.data).toLocaleDateString("pl-PL")}
+              </span>
+              <span>
+                {res.dzial
+                  ? res.dzial[0].toUpperCase() + res.dzial.slice(1)
+                  : "Test ogólny"}
+                :
+              </span>
+              <span>
+                {res.score}/{res.total}
+              </span>
+            </div>
           ))}
           <h2>Podsumowanie</h2>
 
