@@ -3,6 +3,7 @@ const dzialy = [
   "logarytmy",
   "wartość bezwzględna",
   "równania i nierówności",
+  "wielomiany",
   "funkcja liniowa",
   "funkcja kwadratowa",
   "funkcje, wykresy",
@@ -14,6 +15,10 @@ const dzialy = [
   "geometria analityczna",
   "dowody algebraiczne",
   "dowody geometryczne",
+  "statystyka",
+  "układy równań",
+  "funkcja homograficzna",
+  "analiza matematyczna",
 ];
 
 export default dzialy;
