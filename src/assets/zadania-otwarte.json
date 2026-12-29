@@ -1,5 +1,6 @@
 [
   {
+    "id": "o0001",
     "typ": "zadanie_maturalne",
     "rok": 2025,
     "miesiac": "sierpień",
@@ -18,6 +19,7 @@
     }
   },
   {
+    "id": "o0002",
     "typ": "zadanie_maturalne",
     "rok": 2025,
     "miesiac": "sierpień",
@@ -36,6 +38,7 @@
     }
   },
   {
+    "id": "o0003",
     "typ": "zadanie_maturalne",
     "rok": 2025,
     "miesiac": "sierpień",
@@ -46,7 +49,7 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["kombinatoryka i rachunek prawdopodobieństwa"],
+    "dzialy": ["statystyka"],
     "tresc": "W stacji diagnostycznej odnotowywano liczby usterek wykrytych podczas przeglądów technicznych pięcioletnich samochodów w lipcu 2025 roku. Wszystkie odnotowane wyniki przedstawiono na poniższym diagramie. Na osi poziomej podano liczbę usterek, które zostały wykryte podczas przeglądów, a na osi pionowej podano liczbę samochodów, w których wykryto daną liczbę usterek. Uzupełnij zdania. Wpisz odpowiednie liczby w wykropkowanych miejscach, aby zdania były prawdziwe.\n\n 1. Dominanta liczby usterek wykrytych na tej stacji podczas tych przeglądów jest równa ............ .\n\n 2. Średnia arytmetyczna liczby usterek wykrytych na tej stacji podczas tych przeglądów jest równa ............ . \n\n 3. Liczba samochodów, w których wykryto podczas tych przeglądów co najmniej dwie usterki, stanowi ............ procent liczby samochodów, w których wykryto dokładnie jedną usterkę.",
     "img": {
       "src": "/images/2025/zadanie30sierpien2025.png",
@@ -54,6 +57,7 @@
     }
   },
   {
+    "id": "o0004",
     "typ": "zadanie_maturalne",
     "rok": 2025,
     "miesiac": "lipiec",
@@ -68,6 +72,7 @@
     "tresc": "Wykaż, że liczba \\(8^{50}-2^{145}\\) jest podzielna przez \\(31\\)."
   },
   {
+    "id": "o0005",
     "typ": "zadanie_maturalne",
     "rok": 2025,
     "miesiac": "sierpień",
@@ -82,6 +87,7 @@
     "tresc": "Dane jest równanie \\(\\dfrac{3}{3x-7}=\\dfrac{5x}{x-8}\\), gdzie \\(x\\neq\\dfrac{7}{3}\\) i \\(x\\neq 8\\). Wyznacz wszystkie rozwiązania tego równania należące do przedziału \\(\\left(\\dfrac{5}{4},+\\infty\\right)\\). Zapisz obliczenia."
   },
   {
+    "id": "o0006",
     "typ": "zadanie_maturalne",
     "rok": 2025,
     "miesiac": "sierpień",
@@ -96,6 +102,7 @@
     "tresc": "Rozwiąż nierówność $$-3x^2>6x-9.$$ Zapisz obliczenia."
   },
   {
+    "id": "o0007",
     "typ": "zadanie_maturalne",
     "rok": 2025,
     "miesiac": "sierpień",
@@ -106,10 +113,11 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["równania i nierówności"],
+    "dzialy": ["równania i nierówności", "układy równań"],
     "tresc": "Właściciel restauracji kupił 75 kilogramów pomidorów: \\(x\\) kg pomidorów malinowych w cenie 11 złotych za kilogram oraz \\(y\\) kg pomidorów cherry w cenie 7,98 złotych za kilogram. Za pomidory zapłacił łącznie 752,52 złotych. Oblicz, ile kilogramów pomidorów malinowych kupił właściciel restauracji. Zapisz obliczenia."
   },
   {
+    "id": "o0008",
     "typ": "zadanie_maturalne",
     "rok": 2025,
     "miesiac": "sierpień",
@@ -120,10 +128,11 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["funkcje, wykresy"],
+    "dzialy": ["funkcje, wykresy", "funkcja liniowa"],
     "tresc": "Uzupełnij zdania. Wpisz odpowiednie przedziały w wykropkowanych miejscach, aby zdania były prawdziwe.\n\n 1. Zbiorem wartości funkcji \\(f\\) jest przedział ............ .\n\n 2. Zbiorem wszystkich rozwiązań nierówności \\(f(x)<-2\\) jest przedział ............ ."
   },
   {
+    "id": "o0009",
     "typ": "zadanie_maturalne",
     "rok": 2025,
     "miesiac": "sierpień",
@@ -138,6 +147,7 @@
     "tresc": "Doświadczenie losowe polega na dwukrotnym rzucie symetryczną sześcienną kostką do gry, która na każdej ściance ma inną liczbę oczek – od jednego oczka do sześciu oczek. Zapisujemy kolejno liczby wyrzuconych oczek i w ten sposób otrzymujemy liczbę dwucyfrową, przy czym pierwsza wyrzucona liczba oczek jest cyfrą dziesiątek, a druga – cyfrą jedności tej liczby dwucyfrowej. Oblicz prawdopodobieństwo zdarzenia A polegającego na tym, że otrzymana w ten sposób liczba dwucyfrowa będzie nieparzysta i podzielna przez 3. Zapisz obliczenia."
   },
   {
+    "id": "o0010",
     "typ": "zadanie_maturalne",
     "rok": 2025,
     "miesiac": "sierpień",
@@ -148,10 +158,11 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["funkcja kwadratowa"],
+    "dzialy": ["funkcja kwadratowa", "analiza matematyczna"],
     "tresc": "Hotel ma do dyspozycji gości 80 pokoi jednoosobowych. Właściciel hotelu przeanalizował wpływ ceny za dobę hotelową na liczbę wynajętych pokoi i stwierdził, że: przy wyjściowej cenie wynoszącej 120 zł za jedną dobę hotelową wszystkie pokoje są wynajęte; każdy wzrost ceny za dobę hotelową o 5 zł skutkuje spadkiem liczby wynajmowanych pokoi o 1. Przyjmijmy, że dobowy przychód \\(P\\) hotelu z wynajmowania pokoi, w zależności od podwyżki ceny wyjściowej za dobę hotelową o \\(5x\\) złotych, opisuje funkcja $$P(x)=(80-x)(120+5x),$$ gdzie \\(x\\) jest liczbą całkowitą spełniającą warunki \\(x\\ge 0\\) i \\(x\\le 80\\). Oblicz, jaka powinna być cena wynajęcia jednoosobowego pokoju (za dobę hotelową), aby dobowy przychód hotelu z wynajmowania pokoi był największy. Zapisz obliczenia."
   },
   {
+    "id": "o0011",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -162,10 +173,11 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["dowody algebraiczne"],
+    "dzialy": ["dowody algebraiczne", "liczby i potęgi"],
     "tresc": "Wykaż, że dla każdej nieparzystej liczby całkowitej \\(n\\) liczba \\(3n^2+6n+15\\) jest podzielna przez \\(12\\)."
   },
   {
+    "id": "o0012",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -180,6 +192,7 @@
     "tresc": "Rozwiąż nierówność:\n\n\\[ \\log(3x-2)<1 \\]\n\nZapisz obliczenia."
   },
   {
+    "id": "o0013",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -190,10 +203,11 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["równania i nierówności"],
+    "dzialy": ["układy równań", "równania i nierówności"],
     "tresc": "W pewnym sklepie czekolada \\(\\mathcal{C}\\) kosztuje \\(x\\) złotych, a baton \\(\\mathcal{B}\\) kosztuje \\(y\\) złotych. Piotr kupił w tym sklepie 8 czekolad \\(\\mathcal{C}\\) oraz 4 batony \\(\\mathcal{B}\\) i zapłacił za te zakupy 82 złote. Natalia kupiła w tym sklepie 3 czekolady \\(\\mathcal{C}\\) oraz 9 batonów \\(\\mathcal{B}\\) i zapłaciła za te zakupy 60 złotych.\n\nOblicz cenę \\(x\\) czekolady \\(\\mathcal{C}\\). Zapisz obliczenia."
   },
   {
+    "id": "o0014",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -204,10 +218,11 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["funkcje, wykresy"],
+    "dzialy": ["funkcje, wykresy", "funkcja liniowa"],
     "tresc": "Funkcja \\(f\\) jest określona następująco:\n\n\\[ f(x)=\\begin{cases}1 & \\text{dla } x\\in(-5,-3] \\\\ -x-2 & \\text{dla } x\\in(-3,1] \\\\ x-4 & \\text{dla } x\\in(1,5) \\end{cases} \\]\n\nWykres funkcji \\(y=f(x)\\) przedstawiono w kartezjańskim układzie współrzędnych \\((x,y)\\) na rysunku poniżej.\n Uzupełnij zdania. Wpisz odpowiednie przedziały w wykropkowanych miejscach, aby zdania były prawdziwe.\n\n1. Zbiorem wartości funkcji \\(f\\) jest przedział …………………… .\n\n2. Zbiorem wszystkich argumentów, dla których funkcja \\(f\\) przyjmuje wartości ujemne, jest przedział …………………… .\n\n3. Zbiorem wszystkich argumentów, dla których funkcja \\(f\\) przyjmuje największą wartość, jest przedział …………………… ."
   },
   {
+    "id": "o0015",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -222,6 +237,7 @@
     "tresc": "Funkcja liniowa \\(f\\) jest określona wzorem $$f(x)=5x+m^2+6m,$$ gdzie \\(m\\) jest pewną liczbą rzeczywistą. W kartezjańskim układzie współrzędnych \\((x,y)\\) wykres funkcji \\(f\\) przecina oś \\(Oy\\) w punkcie o współrzędnych \\((0,-9)\\).\n\nOblicz \\(m\\). Zapisz obliczenia."
   },
   {
+    "id": "o0016",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -232,10 +248,11 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["ciągi"],
+    "dzialy": ["ciągi", "układy równań"],
     "tresc": "Ciąg arytmetyczny \\((a_n)\\) jest określony dla każdej liczby naturalnej \\(n\\ge 1\\). Suma \\(S_{10}\\) dziesięciu początkowych kolejnych wyrazów tego ciągu jest równa 90. Średnia arytmetyczna pierwszego, siódmego i ósmego wyrazu tego ciągu jest równa 10.\n\nOblicz pierwszy wyraz i różnicę ciągu \\((a_n)\\). Zapisz obliczenia."
   },
   {
+    "id": "o0017",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -250,6 +267,7 @@
     "tresc": "W trapezie równoramiennym ABCD przekątna BD ma długość 39 i tworzy z dłuższą podstawą AB taki kąt ostry \\(\\alpha\\), że \\(\\cos\\alpha=\\dfrac{12}{13}\\). Różnica długości podstaw AB i CD tego trapezu jest równa 40.\n\nOblicz długość ramienia AD tego trapezu. Zapisz obliczenia."
   },
   {
+    "id": "o0018",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -260,10 +278,15 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["geometria przestrzenna", "funkcja kwadratowa"],
+    "dzialy": [
+      "geometria przestrzenna",
+      "funkcja kwadratowa",
+      "analiza matematyczna"
+    ],
     "tresc": "Rozważamy wszystkie walce, w których suma średnicy podstawy walca i wysokości walca jest równa 10. Niech \\(P(r)\\) oznacza pole powierzchni bocznej takiego walca w zależności od promienia \\(r\\) podstawy walca.\n\nWyznacz wzór i dziedzinę funkcji \\(P\\) zmiennej \\(r\\).\n\nOblicz promień \\(r\\) podstawy tego z rozważanych walców, którego pole powierzchni bocznej jest największe. Zapisz obliczenia."
   },
   {
+    "id": "o0019",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -274,7 +297,7 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["kombinatoryka i rachunek prawdopodobieństwa"],
+    "dzialy": ["statystyka", "kombinatoryka i rachunek prawdopodobieństwa"],
     "tresc": "Wśród $120$ osób przeprowadzono ankietę, w której zadano pytanie: Ile godzin snu potrzebujesz, aby być wypoczętym? Każdy z ankietowanych zaznaczył dokładnie jedną odpowiedź. Wyniki ankiety przedstawiono w poniższej tabeli.\n\nDeklarowana liczba godzin snu: $4, 5, 6, 7, 8, 9, 10$.\nLiczba osób, które zadeklarowały daną liczbę godzin snu: $6, 4, 14, 36, 38, 10, 12$.\n\nUzupełnij zdania. Wpisz odpowiednie liczby w wykropkowanych miejscach, aby zdania były prawdziwe.\n\n1. Mediana deklarowanej liczby godzin snu przez osoby uczestniczące w ankiecie jest równa ............ .\n\n2. Dominanta deklarowanej liczby godzin snu przez osoby uczestniczące w ankiecie jest równa ............ .\n\n3. Prawdopodobieństwo zdarzenia polegającego na tym, że jedna osoba wybrana losowo spośród ankietowanych zadeklarowała 10 godzin snu, jest równe ............ .",
     "dane": {
       "liczba_ankietowanych": 120,
@@ -311,6 +334,7 @@
     }
   },
   {
+    "id": "o0020",
     "typ": "zadanie_maturalne",
     "rok": 2025,
     "miesiac": "sierpień",
@@ -323,5 +347,114 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria analityczna", "funkcja liniowa"],
     "tresc": "W kartezjańskim układzie współrzędnych $(x, y)$ proste $k$ oraz $l$ są określone równaniami: $$k: y = (3 - m)x + 5,$$ $$l: y = (m + 3)x - 4.$$ Uzupełnij zdanie. Wpisz odpowiednią liczbę w wykropkowanym miejscu, aby zdanie było prawdziwe. Proste $k$ oraz $l$ są równoległe, gdy liczba $$m$$ jest równa ............ ."
+  },
+  {
+    "id": "o0021",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 3,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 2
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["dowody algebraiczne", "liczby i potęgi"],
+    "tresc": "Wykaż, że dla każdej liczby naturalnej $n\\geq 1$ liczba $$(2n+5)^2+3$$ jest podzielna przez $4$."
+  },
+  {
+    "id": "o0022",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 7,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 3
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["wielomiany", "równania i nierówności"],
+    "tresc": "Rozwiąż równanie:\n\n$$x^3+5x^2-2x-10=0$$\n\nZapisz obliczenia."
+  },
+  {
+    "id": "o0023",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 10,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["funkcja liniowa", "trygonometria"],
+    "tresc": "Funkcja liniowa $f$ jest określona wzorem $$f(x)=\\dfrac{\\sqrt{3}}{3}x-3.$$ W kartezjańskim układzie współrzędnych $(x,y)$ wykres funkcji $y=f(x)$ jest prostą nachyloną do osi $Ox$ pod kątem ostrym $\\alpha$.\n\nUzupełnij poniższe zdanie. Wpisz odpowiednią liczbę w wykropkowanym miejscu tak, aby zdanie było prawdziwe.\n\nSinus kąta $\\alpha$ jest równy .......... ."
+  },
+  {
+    "id": "o0024",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 30,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 3
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["funkcja kwadratowa", "analiza matematyczna"],
+    "tresc": "Suma dwóch nieujemnych liczb rzeczywistych $x$ oraz $y$ jest równa $12$.\n\nWyznacz $x$ oraz $y$, dla których wartość wyrażenia $$2x^2+y^2$$ jest najmniejsza. Oblicz tę najmniejszą wartość. Zapisz obliczenia."
+  },
+  {
+    "id": "o0025",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 29,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 2
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["kombinatoryka i rachunek prawdopodobieństwa"],
+    "tresc": "Dane są dwa zbiory: $$C=\\{0,4,5,7,9\\}$$ oraz $$D=\\{1,2,3\\}.$$ Losujemy jedną liczbę ze zbioru $C$, a następnie losujemy jedną liczbę ze zbioru $D$.\n\nOblicz prawdopodobieństwo zdarzenia $A$ polegającego na tym, że suma wylosowanych liczb będzie większa od $9$. Zapisz obliczenia."
+  },
+  {
+    "id": "o0026",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 21,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 4
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["geometria analityczna", "układy równań", "funkcja liniowa"],
+    "tresc": "W kartezjańskim układzie współrzędnych $(x,y)$ przekątne równoległoboku $ABCD$ przecinają się w punkcie $S=(9,11)$. Bok $AB$ tego równoległoboku zawiera się w prostej o równaniu $y=\\dfrac{1}{2}x-1$, a bok $AD$ zawiera się w prostej o równaniu $y=2x-4$.\n\nOblicz współrzędne wierzchołka $B$. Zapisz obliczenia."
+  },
+  {
+    "id": "o0027",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 20,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 2
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["geometria płaska"],
+    "tresc": "Podstawy trapezu prostokątnego $ABCD$ mają długości: $|AB|=12$ oraz $|CD|=6$. Wysokość $AD$ tego trapezu ma długość $24$. Na odcinku $AD$ leży punkt $E$ taki, że $|\\angle BEA|=|\\angle CED|$ (zobacz rysunek).\n\nOblicz długość odcinka $BE$. Zapisz obliczenia.",
+    "img": {
+      "src": "/images/2024/zadanie20sierpien2024.png",
+      "alt": "trapez"
+    }
   }
 ]

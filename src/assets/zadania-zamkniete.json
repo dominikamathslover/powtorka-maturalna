@@ -13,7 +13,7 @@
     "poziom": "podstawowy",
     "dzialy": ["wartość bezwzględna", "liczby i potęgi"],
     "poprawna": "C",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Liczba $$|\\sqrt{5} - 3| + |\\sqrt{5} - 1|$$ jest równa:",
+    "tresc": "Liczba $$|\\sqrt{5} - 3| + |\\sqrt{5} - 1|$$ jest równa:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -47,7 +47,7 @@
     "poziom": "podstawowy",
     "dzialy": ["liczby i potęgi"],
     "poprawna": "D",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Liczba $$\\dfrac{25^{-2}}{125^{-4}}$$ jest równa:",
+    "tresc": "Liczba $$\\dfrac{25^{-2}}{125^{-4}}$$ jest równa:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -81,7 +81,7 @@
     "poziom": "podstawowy",
     "dzialy": ["liczby i potęgi"],
     "poprawna": "C",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Liczba $$\\sqrt[3]{24} + \\sqrt[3]{192}$$ jest równa:",
+    "tresc": "Liczba $$\\sqrt[3]{24} + \\sqrt[3]{192}$$ jest równa:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -115,7 +115,7 @@
     "poziom": "podstawowy",
     "dzialy": ["logarytmy"],
     "poprawna": "A",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Liczba $$\\log_{3}2 - \\log_{3}18$$ jest równa:",
+    "tresc": "Liczba $$\\log_{3}2 - \\log_{3}18$$ jest równa:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -147,9 +147,9 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["równania i nierówności"],
+    "dzialy": ["wielomiany"],
     "poprawna": "A",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Dla każdej liczby rzeczywistej x i dla każdej liczby rzeczywistej y wartość wyrażenia $$(3x + y)^{2} - (3x - y)^{2}$$ jest równa wartości wyrażenia:",
+    "tresc": " Dla każdej liczby rzeczywistej x i dla każdej liczby rzeczywistej y wartość wyrażenia $$(3x + y)^{2} - (3x - y)^{2}$$ jest równa wartości wyrażenia:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -183,7 +183,7 @@
     "poziom": "podstawowy",
     "dzialy": ["równania i nierówności"],
     "poprawna": "A",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Zbiorem wszystkich rozwiązań nierówności $$3 - x \\geq  \\dfrac{5x - 1}{2}$$ jest przedział:",
+    "tresc": "Zbiorem wszystkich rozwiązań nierówności $$3 - x \\geq  \\dfrac{5x - 1}{2}$$ jest przedział:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -215,9 +215,9 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["równania i nierówności"],
+    "dzialy": ["równania i nierówności", "wielomiany"],
     "poprawna": "C",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Suma wszystkich rozwiązań równania $$(3x - 12)(10 + 5x)(x - 3) = 0$$ jest równa:",
+    "tresc": "Suma wszystkich rozwiązań równania $$(3x - 12)(10 + 5x)(x - 3) = 0$$ jest równa:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -251,7 +251,7 @@
     "poziom": "podstawowy",
     "dzialy": ["funkcja liniowa"],
     "poprawna": "A",
-    "tresc": "Miejscem zerowym funkcji liniowej g jest liczba $-3$. Dla argumentu 0 funkcja g przyjmuje wartość $-\\dfrac{3}{2}$. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Funkcja g jest określona wzorem.",
+    "tresc": "Miejscem zerowym funkcji liniowej g jest liczba $-3$. Dla argumentu 0 funkcja g przyjmuje wartość $-\\dfrac{3}{2}$. Funkcja g jest określona wzorem.",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -285,7 +285,7 @@
     "poziom": "podstawowy",
     "dzialy": ["funkcja kwadratowa"],
     "poprawna": "C",
-    "tresc": "Funkcja kwadratowa f jest określona wzorem $$f(x) = \\dfrac{1}{2} x^{2} + bx + c,$$ gdzie b oraz c są liczbami rzeczywistymi. Jednym z miejsc zerowych funkcji f jest liczba $6$. W kartezjańskim układzie współrzędnych $(x, y)$ prosta o równaniu $x = 1$ jest osią symetrii wykresu funkcji f. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Funkcja f jest określona wzorem.",
+    "tresc": "Funkcja kwadratowa $f$ jest określona wzorem $$f(x) = \\dfrac{1}{2} x^{2} + bx + c,$$ gdzie b oraz c są liczbami rzeczywistymi. Jednym z miejsc zerowych funkcji f jest liczba $6$. W kartezjańskim układzie współrzędnych $(x, y)$ prosta o równaniu $x = 1$ jest osią symetrii wykresu funkcji f. Funkcja f jest określona wzorem.",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -318,7 +318,7 @@
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
     "dzialy": ["funkcja kwadratowa"],
-    "tresc": "Oceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+    "tresc": "Funkcja kwadratowa $f$ jest określona wzorem $$f(x) = \\dfrac{1}{2} x^{2} + bx + c,$$ gdzie b oraz c są liczbami rzeczywistymi. Jednym z miejsc zerowych funkcji f jest liczba $6$. W kartezjańskim układzie współrzędnych $(x, y)$ prosta o równaniu $x = 1$ jest osią symetrii wykresu funkcji f.\n\n Oceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
     "stwierdzenia": [
       {
         "tresc": "Współczynnik b we wzorze funkcji f jest liczbą dodatnią.",
@@ -346,7 +346,7 @@
     "poziom": "podstawowy",
     "dzialy": ["funkcja kwadratowa", "funkcje, wykresy"],
     "poprawna": "D",
-    "tresc": "Funkcja g jest określona dla każdej liczby rzeczywistej x wzorem $$g(x) = f(x - 3).$$ Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Osią symetrii wykresu funkcji g jest prosta o równaniu:",
+    "tresc": "Funkcja kwadratowa f jest określona wzorem $$f(x) = \\dfrac{1}{2} x^{2} + bx + c,$$ gdzie b oraz c są liczbami rzeczywistymi. Jednym z miejsc zerowych funkcji f jest liczba $6$. W kartezjańskim układzie współrzędnych $(x, y)$ prosta o równaniu $x = 1$ jest osią symetrii wykresu funkcji f. Funkcja g jest określona dla każdej liczby rzeczywistej x wzorem $$g(x) = f(x - 3).$$ Osią symetrii wykresu funkcji g jest prosta o równaniu:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -380,7 +380,7 @@
     "poziom": "podstawowy",
     "dzialy": ["ciągi"],
     "poprawna": "C",
-    "tresc": "Ciąg (aₙ) jest określony wzorem $$aₙ = 32 \\cdot \\dfrac{ (-1)^{n} }{ 2^{n - 1}}$$ dla każdej liczby naturalnej n ≥ 1. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Szósty wyraz ciągu (aₙ) jest równy:",
+    "tresc": "Ciąg (aₙ) jest określony wzorem $$aₙ = 32 \\cdot \\dfrac{ (-1)^{n} }{ 2^{n - 1}}$$ dla każdej liczby naturalnej n ≥ 1. Szósty wyraz ciągu (aₙ) jest równy:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -414,7 +414,7 @@
     "poziom": "podstawowy",
     "dzialy": ["ciągi"],
     "poprawna": "B",
-    "tresc": "Ciąg arytmetyczny $(aₙ)$ jest określony dla każdej liczby naturalnej $n \\geq  1.$ Różnica tego ciągu jest równa $(-4)$ oraz $a₁₀ = -24$. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Szósty wyraz ciągu $(aₙ)$ jest równy:",
+    "tresc": "Ciąg arytmetyczny $(aₙ)$ jest określony dla każdej liczby naturalnej $n \\geq  1.$ Różnica tego ciągu jest równa $(-4)$ oraz $a₁₀ = -24$. Szósty wyraz ciągu $(aₙ)$ jest równy:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -448,7 +448,7 @@
     "poziom": "podstawowy",
     "dzialy": ["ciągi"],
     "poprawna": "B",
-    "tresc": "Ciąg geometryczny $(aₙ)$, o wszystkich wyrazach rzeczywistych różnych od $0$, jest określony dla każdej liczby naturalnej $n \\geq  1$. Wyrazy tego ciągu spełniają warunek $a₃ = -8 \\cdot  a₆$. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Iloraz ciągu $aₙ$ jest równy:",
+    "tresc": "Ciąg geometryczny $(aₙ)$, o wszystkich wyrazach rzeczywistych różnych od $0$, jest określony dla każdej liczby naturalnej $n \\geq  1$. Wyrazy tego ciągu spełniają warunek $a₃ = -8 \\cdot  a₆$.   Iloraz ciągu $aₙ$ jest równy:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -482,7 +482,7 @@
     "poziom": "podstawowy",
     "dzialy": ["ciągi"],
     "poprawna": "B",
-    "tresc": "Trzywyrazowy ciąg $(\\sqrt{5}, 1, x)$ jest arytmetyczny. Trzywyrazowy ciąg $(\\sqrt{5}, 1, y)$ jest geometryczny. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Liczby $x$ oraz $y$ spełniają warunki:",
+    "tresc": "Trzywyrazowy ciąg $(\\sqrt{5}, 1, x)$ jest arytmetyczny. Trzywyrazowy ciąg $(\\sqrt{5}, 1, y)$ jest geometryczny.   Liczby $x$ oraz $y$ spełniają warunki:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -516,7 +516,7 @@
     "poziom": "podstawowy",
     "dzialy": ["trygonometria"],
     "poprawna": "D",
-    "tresc": "Kąt $\\alpha$ jest ostry oraz $\\cos \\alpha = \\dfrac{5}{13}$. Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Tangens kąta $\\alpha$ jest równy:",
+    "tresc": "Kąt $\\alpha$ jest ostry oraz $\\cos \\alpha = \\dfrac{5}{13}$.   Tangens kąta $\\alpha$ jest równy:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -550,7 +550,7 @@
     "poziom": "podstawowy",
     "dzialy": ["trygonometria"],
     "poprawna": "D",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Liczba $$\\sin 30° \\cdot  \\cos 60° + \\sin 60° \\cdot  \\cos 30°$$ jest równa:",
+    "tresc": "  Liczba $$\\sin 30° \\cdot  \\cos 60° + \\sin 60° \\cdot  \\cos 30°$$ jest równa:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -584,7 +584,7 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria płaska"],
     "poprawna": "D",
-    "tresc": "Punkty A, B, C oraz D leżą na okręgu o środku w punkcie $S$ i o promieniu $36$. Punkt S leży na odcinku BD. Kąt BDA ma miarę $40°$, a kąt DBC ma miarę $65°$ (zobacz rysunek). Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Miara kąta ostrego BSA jest równa:",
+    "tresc": "Punkty A, B, C oraz D leżą na okręgu o środku w punkcie $S$ i o promieniu $36$. Punkt S leży na odcinku BD. Kąt BDA ma miarę $40°$, a kąt DBC ma miarę $65°$ (zobacz rysunek).   Miara kąta ostrego BSA jest równa:",
     "img": {
       "src": "/images/2025/zadanie21sierpien2025.png",
       "alt": "okrag z zaznaczonymi katami wpisanymi i katem srodkowym"
@@ -622,7 +622,11 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria płaska"],
     "poprawna": "B",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Długość łuku BC, na którym jest oparty kąt wpisany CDB, jest równa:",
+    "tresc": "  Długość łuku BC, na którym jest oparty kąt wpisany CDB, jest równa:",
+    "img": {
+      "src": "/images/2025/zadanie21sierpien2025.png",
+      "alt": "okrag z zaznaczonymi katami wpisanymi i katem srodkowym"
+    },
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -656,7 +660,7 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria płaska", "trygonometria"],
     "poprawna": "B",
-    "tresc": "Dany jest trójkąt ABC, w którym $|AB| = 6$, $|AC| = 4$ oraz $|\\angle CAB| = 60°$ (zobacz rysunek). Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Pole trójkąta ABC jest równe:",
+    "tresc": "Dany jest trójkąt ABC, w którym $|AB| = 6$, $|AC| = 4$ oraz $|\\angle CAB| = 60°$ (zobacz rysunek).   Pole trójkąta ABC jest równe:",
     "img": {
       "src": "/images/2025/zadanie22sierpien2025.png",
       "alt": "trojkat ostrokatny o bokach 4 i 6 i kacie miedzy nimi 60 stopni"
@@ -694,10 +698,10 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria płaska", "trygonometria"],
     "poprawna": "A",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych. Długość boku BC trójkąta ABC jest równa:",
+    "tresc": "  Długość boku BC trójkąta ABC jest równa:",
     "img": {
-      "src": "/images/2025/zadanie23sierpien2025.png",
-      "alt": "trojkat ostrokatny o bokach $4$ i $6$ i kacie miedzy nimi $60$ stopni"
+      "src": "/images/2025/zadanie22sierpien2025.png",
+      "alt": "trojkat ostrokatny o bokach 4 i 6 i kacie miedzy nimi 60 stopni"
     },
     "odpowiedzi": [
       {
@@ -732,6 +736,10 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria płaska"],
     "tresc": "Dany jest trapez ABCD o podstawach AB i CD takich, że $|AB| = 2 \\cdot  |CD|$. Przekątne AC i BD przecinają się w punkcie E (zobacz rysunek). Oceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F  jeśli jest fałszywe.",
+    "img": {
+      "src": "/images/2025/zadanie23sierpien2025.png",
+      "alt": "trapez"
+    },
     "stwierdzenia": [
       {
         "tresc": "Pola trójkątów BCE oraz AED są równe.",
@@ -745,9 +753,8 @@
       }
     ]
   },
-
   {
-    "id": "z0024",
+    "id": "z0023",
     "typ": "zadanie_maturalne",
     "rok": 2025,
     "miesiac": "sierpień",
@@ -774,7 +781,75 @@
     ]
   },
   {
+    "id": "z0024",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 27,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["geometria przestrzenna"],
+    "poprawna": "D",
+    "tresc": "Objętość walca o promieniu podstawy $2$ jest równa $16\\pi^2$.\n\nWysokość tego walca jest równa:",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$2$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$4$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$2\\pi$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$4\\pi$"
+      }
+    ]
+  },
+  {
     "id": "z0025",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 28,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["kombinatoryka i rachunek prawdopodobieństwa"],
+    "poprawna": "C",
+    "tresc": "Wszystkich trzycyfrowych liczb naturalnych większych od $500$, w których zapisie dziesiętnym występują tylko cyfry nieparzyste, jest:",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$13$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$50$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$75$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$107$"
+      }
+    ]
+  },
+  {
+    "id": "z0026",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -787,7 +862,7 @@
     "poziom": "podstawowy",
     "dzialy": ["liczby i potęgi"],
     "poprawna": "A",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $$\\sqrt[3]{-27} + \\sqrt[5]{-1}$$ jest równa:",
+    "tresc": " \n\nLiczba $$\\sqrt[3]{-27} + \\sqrt[5]{-1}$$ jest równa:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -808,7 +883,7 @@
     ]
   },
   {
-    "id": "z0026",
+    "id": "z0027",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -821,7 +896,7 @@
     "poziom": "podstawowy",
     "dzialy": ["liczby i potęgi"],
     "poprawna": "B",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $$\\dfrac{3^{-1} \\cdot  4^{0,5}}{3^{-2} \\cdot  2^{-1}}$$ jest równa:",
+    "tresc": " \n\nLiczba $$\\dfrac{3^{-1} \\cdot  4^{0,5}}{3^{-2} \\cdot  2^{-1}}$$ jest równa:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -842,7 +917,7 @@
     ]
   },
   {
-    "id": "z0027",
+    "id": "z0028",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -855,7 +930,7 @@
     "poziom": "podstawowy",
     "dzialy": ["logarytmy"],
     "poprawna": "B",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $$\\log_{8}4 + \\log_{8}32 - \\log_{8}2$$ jest równa:",
+    "tresc": "Liczba $$\\log_{8}4 + \\log_{8}32 - \\log_{8}2$$ jest równa:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -876,7 +951,7 @@
     ]
   },
   {
-    "id": "z0028",
+    "id": "z0029",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -887,9 +962,9 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["liczby i potęgi"],
+    "dzialy": ["liczby i potęgi", "wielomiany"],
     "poprawna": "C",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nLiczba $$(\\pi + 1)^{2} - (\\pi - 1)^{2}$$ jest równa:",
+    "tresc": "Liczba $$(\\pi + 1)^{2} - (\\pi - 1)^{2}$$ jest równa:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -910,7 +985,7 @@
     ]
   },
   {
-    "id": "z0029",
+    "id": "z0030",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -923,7 +998,7 @@
     "poziom": "podstawowy",
     "dzialy": ["równania i nierówności"],
     "poprawna": "C",
-    "tresc": "Dana jest nierówność:\n\n$$\\dfrac{7 + 2x}{5} \\geq  \\dfrac{4}{15}$$\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nNajmniejszą liczbą całkowitą, która spełnia tę nierówność, jest:",
+    "tresc": "Dana jest nierówność:\n\n$$\\dfrac{7 + 2x}{5} \\geq  \\dfrac{4}{15}.$$ Najmniejszą liczbą całkowitą, która spełnia tę nierówność, jest:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -944,7 +1019,7 @@
     ]
   },
   {
-    "id": "z0030",
+    "id": "z0031",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -955,9 +1030,9 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["równania i nierówności"],
+    "dzialy": ["równania i nierówności", "wielomiany"],
     "poprawna": "B",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nSuma wszystkich rozwiązań równania $$(x^{2} - 4)(x^{2} - 9) = 0$$ jest równa:",
+    "tresc": "Suma wszystkich rozwiązań równania $$(x^{2} - 4)(x^{2} - 9) = 0$$ jest równa:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -978,7 +1053,7 @@
     ]
   },
   {
-    "id": "z0031",
+    "id": "z0032",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -989,9 +1064,9 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["równania i nierówności"],
+    "dzialy": ["wielomiany"],
     "poprawna": "A",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nDla każdej liczby rzeczywistej x różnej od -2, 0 oraz 2 wartość wyrażenia $$\\left(\\dfrac{4}{x^{2} + 2x}\\right) : \\left(\\dfrac{5x}{4 - x^{2}}\\right)$$ jest równa wartości wyrażenia:",
+    "tresc": "Dla każdej liczby rzeczywistej x różnej od -2, 0 oraz 2 wartość wyrażenia $$\\left(\\dfrac{4}{x^{2} + 2x}\\right) : \\left(\\dfrac{5x}{4 - x^{2}}\\right)$$ jest równa wartości wyrażenia:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1003,16 +1078,16 @@
       },
       {
         "oznaczenie": "C",
-        "tresc": "$\\dfrac{20}{((x + 2)^{2} \\cdot  (x - 2))}$"
+        "tresc": "$\\dfrac{20}{(x + 2)^{2} \\cdot  (x - 2)}$"
       },
       {
         "oznaczenie": "D",
-        "tresc": "$\\dfrac{20}{((x + 2)^{2} \\cdot  (2 - x))}$"
+        "tresc": "$\\dfrac{20}{(x + 2)^{2} \\cdot  (2 - x)}$"
       }
     ]
   },
   {
-    "id": "z0032",
+    "id": "z0033",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1023,7 +1098,7 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["funkcja kwadratowa"],
+    "dzialy": ["funkcja kwadratowa", "funkcje, wykresy"],
     "tresc": "Funkcja kwadratowa f jest określona wzorem $$f(x) = 2(x - 2)^{2} + 4.$$\n\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F jeśli jest fałszywe.",
     "stwierdzenia": [
       {
@@ -1039,7 +1114,7 @@
     ]
   },
   {
-    "id": "z0033",
+    "id": "z0034",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1052,7 +1127,7 @@
     "poziom": "podstawowy",
     "dzialy": ["funkcja kwadratowa"],
     "poprawna": "D",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWzorem funkcji f zapisanym w postaci ogólnej jest:",
+    "tresc": "Funkcja kwadratowa f jest określona wzorem $$f(x) = 2(x - 2)^{2} + 4.$$\n\nWzorem funkcji f zapisanym w postaci ogólnej jest:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1073,7 +1148,7 @@
     ]
   },
   {
-    "id": "z0034",
+    "id": "z0035",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1086,7 +1161,7 @@
     "poziom": "podstawowy",
     "dzialy": ["ciągi"],
     "poprawna": "C",
-    "tresc": "Ciąg $(aₙ)$ jest określony wzorem $$aₙ = 32 \\cdot  \\left(\\dfrac{1}{2}\\right)^{(n-5)}$$ dla każdej liczby naturalnej n ≥ 1.\n\nZadanie 14.1. (0-1)\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nTrzeci wyraz ciągu $(aₙ)$ jest równy:",
+    "tresc": "Ciąg $(aₙ)$ jest określony wzorem $$aₙ = 32 \\cdot  \\left(\\dfrac{1}{2}\\right)^{(n-5)}$$ dla każdej liczby naturalnej n ≥ 1.\n\nTrzeci wyraz ciągu $(aₙ)$ jest równy:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1107,7 +1182,7 @@
     ]
   },
   {
-    "id": "z0035",
+    "id": "z0036",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1120,7 +1195,7 @@
     "poziom": "podstawowy",
     "dzialy": ["ciągi"],
     "poprawna": "D",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nCiąg (aₙ) jest:",
+    "tresc": "Ciąg $(aₙ)$ jest określony wzorem $$aₙ = 32 \\cdot  \\left(\\dfrac{1}{2}\\right)^{(n-5)}$$ dla każdej liczby naturalnej n ≥ 1.\n\n Ciąg (aₙ) jest:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1141,7 +1216,7 @@
     ]
   },
   {
-    "id": "z0036",
+    "id": "z0037",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1152,9 +1227,9 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["ciągi"],
+    "dzialy": ["ciągi", "równania i nierówności"],
     "poprawna": "C",
-    "tresc": "Trzywyrazowy ciąg $(x, x + 4, 2x + 8)$, o wszystkich wyrazach dodatnich, jest geometryczny.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nIloraz tego ciągu jest równy:",
+    "tresc": "Trzywyrazowy ciąg $(x, x + 4, 2x + 8)$, o wszystkich wyrazach dodatnich, jest geometryczny.\n\nIloraz tego ciągu jest równy:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1175,7 +1250,7 @@
     ]
   },
   {
-    "id": "z0037",
+    "id": "z0038",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1188,7 +1263,7 @@
     "poziom": "podstawowy",
     "dzialy": ["trygonometria"],
     "poprawna": "C",
-    "tresc": "Kąt $\\alpha$ jest ostry i spełnia warunek $$\\sin \\alpha + \\sin 2\\alpha = \\cos \\alpha - \\cos 2\\alpha + 1.$$\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nTangens kąta $\\alpha$ jest równy:",
+    "tresc": "Kąt $\\alpha$ jest ostry i spełnia warunek $$\\sin \\alpha + \\sin 2\\alpha = \\cos \\alpha - \\cos 2\\alpha + 1.$$\n\nTangens kąta $\\alpha$ jest równy:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1209,7 +1284,7 @@
     ]
   },
   {
-    "id": "z0038",
+    "id": "z0039",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1222,7 +1297,11 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria płaska"],
     "poprawna": "B",
-    "tresc": "Cztery różne punkty: A, B, C oraz D, leżą na okręgu o środku w punkcie S. Odcinek AC jest średnicą tego okręgu. Cięciwa BD przecina tę średnicę. Oznaczmy przez $\\beta$ miarę kąta wpisanego DBC, natomiast przez $\\gamma$ miarę kąta wpisanego ACD (zobacz rysunek).\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nSuma $\\beta + \\gamma$ jest równa:",
+    "tresc": "Cztery różne punkty: A, B, C oraz D, leżą na okręgu o środku w punkcie S. Odcinek AC jest średnicą tego okręgu. Cięciwa BD przecina tę średnicę. Oznaczmy przez $\\beta$ miarę kąta wpisanego DBC, natomiast przez $\\gamma$ miarę kąta wpisanego ACD (zobacz rysunek).\n\nSuma $\\beta + \\gamma$ jest równa:",
+    "img": {
+      "src": "/images/2026/zadanie18sierpien2026.png",
+      "alt": "okrag z zaznaczonymi katami wpisanymi "
+    },
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1243,7 +1322,7 @@
     ]
   },
   {
-    "id": "z0039",
+    "id": "z0040",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1256,7 +1335,7 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria płaska"],
     "poprawna": "C",
-    "tresc": "W prostokątnym trójkącie równoramiennym przeciwprostokątna ma długość $8$.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nObwód tego trójkąta jest równy:",
+    "tresc": "W prostokątnym trójkącie równoramiennym przeciwprostokątna ma długość $8$.\n\nObwód tego trójkąta jest równy:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1277,7 +1356,7 @@
     ]
   },
   {
-    "id": "z0040",
+    "id": "z0041",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1290,7 +1369,7 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria płaska"],
     "poprawna": "C",
-    "tresc": "Trójkąt ABC o bokach długości $|AB| = 6$, $|AC| = 9$ i $|BC| = 12$ jest podobny do trójkąta KLM o obwodzie $36$.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nNajkrótszy bok trójkąta KLM ma długość:",
+    "tresc": "Trójkąt ABC o bokach długości $|AB| = 6$, $|AC| = 9$ i $|BC| = 12$ jest podobny do trójkąta KLM o obwodzie $36$.\n\nNajkrótszy bok trójkąta KLM ma długość:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1311,7 +1390,7 @@
     ]
   },
   {
-    "id": "z0041",
+    "id": "z0042",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1324,7 +1403,7 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria analityczna", "funkcja liniowa"],
     "poprawna": "D",
-    "tresc": "W kartezjańskim układzie współrzędnych (x, y) punkty $A = (0, -6)$, $B = (4, 2)$ oraz $C = (0, 4)$ są wierzchołkami trójkąta prostokątnego.\n\nZadanie 22.1. $(0-1)$\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nBok AB tego trójkąta zawiera się w prostej o równaniu:",
+    "tresc": "W kartezjańskim układzie współrzędnych (x, y) punkty $A = (0, -6)$, $B = (4, 2)$ oraz $C = (0, 4)$ są wierzchołkami trójkąta prostokątnego. \n\nBok AB tego trójkąta zawiera się w prostej o równaniu:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1345,7 +1424,7 @@
     ]
   },
   {
-    "id": "z0042",
+    "id": "z0043",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1356,9 +1435,9 @@
     },
     "przedmiot": "matematyka",
     "poziom": "podstawowy",
-    "dzialy": ["geometria analityczna", "trygonometria"],
+    "dzialy": ["geometria analityczna", "trygonometria", "geometria płaska"],
     "poprawna": "A",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nTangens kąta ostrego CAB jest równy:",
+    "tresc": "W kartezjańskim układzie współrzędnych (x, y) punkty $A = (0, -6)$, $B = (4, 2)$ oraz $C = (0, 4)$ są wierzchołkami trójkąta prostokątnego. \n\nTangens kąta ostrego CAB jest równy:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1379,7 +1458,7 @@
     ]
   },
   {
-    "id": "z0043",
+    "id": "z0044",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1392,7 +1471,7 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria analityczna"],
     "poprawna": "A",
-    "tresc": "W kartezjańskim układzie współrzędnych $(x, y)$ dany jest okrąg $O$ o środku w punkcie $S = (-8, -6)$. Odcinek AB, gdzie $A = (4, -15)$ i $B = (-20, yB)$, jest średnicą okręgu $O$.\n\nZadanie 23.1. $(0-1)$\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWspółrzędna $yB$ punktu $B$ jest równa:",
+    "tresc": "W kartezjańskim układzie współrzędnych $(x, y)$ dany jest okrąg $O$ o środku w punkcie $S = (-8, -6)$. Odcinek AB, gdzie $A = (4, -15)$ i $B = (-20, yB)$, jest średnicą okręgu $O$.\n\nWspółrzędna $yB$ punktu $B$ jest równa:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1413,7 +1492,7 @@
     ]
   },
   {
-    "id": "z0044",
+    "id": "z0045",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1426,7 +1505,7 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria analityczna"],
     "poprawna": "A",
-    "tresc": "Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nOkrąg $O$ jest określony równaniem:",
+    "tresc": "W kartezjańskim układzie współrzędnych $(x, y)$ dany jest okrąg $O$ o środku w punkcie $S = (-8, -6)$. Odcinek AB, gdzie $A = (4, -15)$ i $B = (-20, yB)$, jest średnicą okręgu $O$.\n\nOkrąg $O$ jest określony równaniem:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1447,7 +1526,7 @@
     ]
   },
   {
-    "id": "z0045",
+    "id": "z0046",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1460,7 +1539,7 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria analityczna", "funkcja liniowa"],
     "poprawna": "C",
-    "tresc": "W kartezjańskim układzie współrzędnych $(x, y)$ proste k oraz l są określone równaniami:\n\n$$k: y = (m - 3)x + (m + 4)\n\n$$ $$l: y = -5x + 1\n\n$$Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nProste $k$ oraz $l$ są równoległe, gdy liczba $m$ jest równa:",
+    "tresc": "W kartezjańskim układzie współrzędnych $(x, y)$ proste k oraz l są określone równaniami:\n\n$$k: y = (m - 3)x + (m + 4)\n\n$$ $$l: y = -5x + 1.$$ Proste $k$ oraz $l$ są równoległe, gdy liczba $m$ jest równa:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1481,7 +1560,7 @@
     ]
   },
   {
-    "id": "z0046",
+    "id": "z0047",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1494,7 +1573,7 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria przestrzenna"],
     "poprawna": "D",
-    "tresc": "Każda z krawędzi graniastosłupa prawidłowego sześciokątnego ma długość $3$.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nObjętość tego graniastosłupa jest równa:",
+    "tresc": "Każda z krawędzi graniastosłupa prawidłowego sześciokątnego ma długość $3$.\n\nObjętość tego graniastosłupa jest równa:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1515,7 +1594,7 @@
     ]
   },
   {
-    "id": "z0047",
+    "id": "z0048",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1528,7 +1607,7 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria przestrzenna", "trygonometria"],
     "poprawna": "D",
-    "tresc": "Krawędź boczna ostrosłupa prawidłowego czworokątnego ma długość $12$ i jest nachylona do płaszczyzny podstawy pod kątem $60°$.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nWysokość tego ostrosłupa jest równa:",
+    "tresc": "Krawędź boczna ostrosłupa prawidłowego czworokątnego ma długość $12$ i jest nachylona do płaszczyzny podstawy pod kątem $60°$.\n\nWysokość tego ostrosłupa jest równa:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1549,7 +1628,7 @@
     ]
   },
   {
-    "id": "z0048",
+    "id": "z0049",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1562,7 +1641,7 @@
     "poziom": "podstawowy",
     "dzialy": ["geometria przestrzenna"],
     "poprawna": "D",
-    "tresc": "W pewnym ostrosłupie liczba wszystkich krawędzi jest o $9$ większa od liczby wszystkich wierzchołków.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPodstawą tego ostrosłupa jest:",
+    "tresc": "W pewnym ostrosłupie liczba wszystkich krawędzi jest o $9$ większa od liczby wszystkich wierzchołków.\n\nPodstawą tego ostrosłupa jest:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1583,7 +1662,7 @@
     ]
   },
   {
-    "id": "z0049",
+    "id": "z0050",
     "typ": "zadanie_maturalne",
     "rok": 2026,
     "miesiac": "sierpień",
@@ -1596,7 +1675,7 @@
     "poziom": "podstawowy",
     "dzialy": ["kombinatoryka i rachunek prawdopodobieństwa"],
     "poprawna": "C",
-    "tresc": "Doświadczenie losowe polega na dwukrotnym rzucie symetryczną sześcienną kostką do gry, która na każdej ściance ma inną liczbę oczek – od jednego oczka do sześciu oczek. Zdarzenie A polega na tym, że suma liczb wyrzuconych oczek będzie większa od $10$.\n\nDokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.\n\nPrawdopodobieństwo zdarzenia A jest równe:",
+    "tresc": "Doświadczenie losowe polega na dwukrotnym rzucie symetryczną sześcienną kostką do gry, która na każdej ściance ma inną liczbę oczek – od jednego oczka do sześciu oczek. Zdarzenie A polega na tym, że suma liczb wyrzuconych oczek będzie większa od $10$.\n\nPrawdopodobieństwo zdarzenia A jest równe:",
     "odpowiedzi": [
       {
         "oznaczenie": "A",
@@ -1613,6 +1692,457 @@
       {
         "oznaczenie": "D",
         "tresc": "$\\dfrac{4}{36}$"
+      }
+    ]
+  },
+  {
+    "id": "z0051",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 1,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["wartość bezwzględna", "równania i nierówności"],
+    "poprawna": "C",
+    "tresc": "Liczba wszystkich całkowitych rozwiązań nierówności $$|x+1|<3$$ jest równa:",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$2$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$3$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$5$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$7$"
+      }
+    ]
+  },
+  {
+    "id": "z0052",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 2,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["liczby i potęgi"],
+    "poprawna": "C",
+    "tresc": "Liczba $$\\left(\\dfrac{4}{25}\\right)^{-0,5}$$ jest równa:",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$0,04$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$0,8$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$2,5$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$0,4$"
+      }
+    ]
+  },
+  {
+    "id": "z0053",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 5,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["równania i nierówności"],
+    "poprawna": "D",
+    "tresc": "Zbiorem wszystkich rozwiązań nierówności $$\\dfrac{3(6-x)}{17}\\leq 3$$ jest przedział:",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$(-\\infty,-11)$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$(-\\infty,-11]$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$(-11,+\\infty)$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$[-11,+\\infty)$"
+      }
+    ]
+  },
+  {
+    "id": "z0054",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 6,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["równania i nierówności", "wielomiany"],
+    "poprawna": "C",
+    "tresc": "Równanie $$\\dfrac{x(x+5)(2-x)}{2x+4}=0$$ w zbiorze liczb rzeczywistych ma dokładnie:",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "dwa rozwiązania: $(-5)$ oraz $2$."
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "dwa rozwiązania: $(-5)$ oraz $0$."
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "trzy rozwiązania: $(-5)$, $0$ oraz $2$."
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "cztery rozwiązania: $(-5)$, $(-2)$, $0$ oraz $2$."
+      }
+    ]
+  },
+  {
+    "id": "z0055",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 8,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["układy równań", "funkcja liniowa", "funkcje, wykresy"],
+    "poprawna": "B",
+    "tresc": "Na rysunku, w kartezjańskim układzie współrzędnych $(x,y)$, przedstawiono interpretację geometryczną jednego z poniższych układów równań A–D.\n\nUkładem równań, którego interpretację geometryczną przedstawiono na rysunku, jest:",
+    "img": {
+      "src": "/images/2024/zadanie8sierpien2024.png",
+      "alt": "uklad wspolrzednych "
+    },
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$$\\begin{cases} y=x+2 \\\\ y=2x-3 \\end{cases}$$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$$\\begin{cases} y=-x+2 \\\\ y=2x-3 \\end{cases}$$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$$\\begin{cases} y=x+2 \\\\ y=-2x-3 \\end{cases}$$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$$\\begin{cases} y=-x+2 \\\\ y=2x+3 \\end{cases}$$"
+      }
+    ]
+  },
+  {
+    "id": "z0056",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": "11.1",
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["funkcja liniowa", "funkcje, wykresy"],
+    "tresc": "Pusta bańka na mleko o pojemności $10$ litrów ma masę $6{,}5$ kg. Jeden litr mleka ma masę $1{,}03$ kg. Niech $x$ oznacza liczbę litrów mleka w tej bańce, a $f(x)$ oznacza wyrażoną w kilogramach masę bańki wraz z mlekiem, gdzie $x\\in[0,10]$.\n\nOceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.",
+    "stwierdzenia": [
+      {
+        "tresc": "Funkcja $f$ jest malejąca.",
+        "odpowiedzi": ["P", "F"],
+        "poprawna": "F"
+      },
+      {
+        "tresc": "Funkcja $f$ nie ma miejsc zerowych.",
+        "odpowiedzi": ["P", "F"],
+        "poprawna": "P"
+      }
+    ]
+  },
+  {
+    "id": "z0057",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": "11.2",
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["funkcja liniowa", "funkcje, wykresy"],
+    "poprawna": "A",
+    "tresc": "Pusta bańka na mleko o pojemności $10$ litrów ma masę $6{,}5$ kg. Jeden litr mleka ma masę $1{,}03$ kg. Niech $x$ oznacza liczbę litrów mleka w tej bańce, a $f(x)$ oznacza wyrażoną w kilogramach masę bańki wraz z mlekiem, gdzie $x\\in[0,10]$.\n\nNajwiększa wartość funkcji $f$ jest równa:",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$16{,}8$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$15{,}8$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$11{,}3$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$10{,}3$"
+      }
+    ]
+  },
+  {
+    "id": "z0058",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": "11.3",
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["funkcja liniowa", "funkcje, wykresy"],
+    "poprawna": "D",
+    "tresc": "Pusta bańka na mleko o pojemności $10$ litrów ma masę $6{,}5$ kg. Jeden litr mleka ma masę $1{,}03$ kg. Niech $x$ oznacza liczbę litrów mleka w tej bańce, a $f(x)$ oznacza wyrażoną w kilogramach masę bańki wraz z mlekiem, gdzie $x\\in[0,10]$.\n\nFunkcja $f$ jest określona wzorem:",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$f(x)=6{,}5x+1{,}03$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$f(x)=1{,}03x+10$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$f(x)=10x+1{,}03$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$f(x)=1{,}03x+6{,}5$"
+      }
+    ]
+  },
+  {
+    "id": "z0059",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": "12.1",
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["funkcja kwadratowa", "funkcje, wykresy"],
+    "poprawna": "D",
+    "tresc": "W kartezjańskim układzie współrzędnych \\((x,y)\\) przedstawiono fragment paraboli, która jest wykresem funkcji kwadratowej \\(f\\) (zobacz rysunek). Wierzchołek tej paraboli oraz punkty przecięcia paraboli z osią \\(Ox\\) układu współrzędnych mają obie współrzędne całkowite. Zbiorem wartości funkcji \\(f\\) jest przedział",
+    "img": {
+      "src": "/images/2024/zadanie12sierpien2024.png",
+      "alt": "funkcja kwadratowa"
+    },
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "\\((-∞,-2]\\)"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "\\([1,+\\infty)\\)"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "\\([-1,3]\\)"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "\\([-2,+\\infty)\\)"
+      }
+    ]
+  },
+  {
+    "id": "z0060",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": "12.2",
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["funkcja kwadratowa", "funkcje, wykresy"],
+    "poprawna": "A",
+    "tresc": "W kartezjańskim układzie współrzędnych \\((x,y)\\) przedstawiono fragment paraboli, która jest wykresem funkcji kwadratowej \\(f\\) (zobacz rysunek). Wierzchołek tej paraboli oraz punkty przecięcia paraboli z osią \\(Ox\\) układu współrzędnych mają obie współrzędne całkowite. Osią symetrii wykresu funkcji \\(f\\) jest prosta o równaniu",
+    "img": {
+      "src": "/images/2024/zadanie12sierpien2024.png",
+      "alt": "funkcja kwadratowa"
+    },
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "\\(x=1\\)"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "\\(y=1\\)"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "\\(x=-2\\)"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "\\(y=-2\\)"
+      }
+    ]
+  },
+  {
+    "id": "z0061",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": "12.3",
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["funkcja kwadratowa", "funkcje, wykresy"],
+    "poprawna": "C",
+    "tresc": "W kartezjańskim układzie współrzędnych \\((x,y)\\) przedstawiono fragment paraboli, która jest wykresem funkcji kwadratowej \\(f\\) (zobacz rysunek).\n\n Funkcja \\(f\\) jest określona wzorem:",
+    "img": {
+      "src": "/images/2024/zadanie12sierpien2024.png",
+      "alt": "funkcja kwadratowa"
+    },
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "\\(f(x)=\\dfrac{1}{2}(x-1)^2+2\\)"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "\\(f(x)=\\dfrac{1}{2}(x+1)^2+2\\)"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "\\(f(x)=\\dfrac{1}{2}(x-1)^2-2\\)"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "\\(f(x)=\\dfrac{1}{2}(x+1)^2-2\\)"
+      }
+    ]
+  },
+  {
+    "id": "z0062",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 13,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["ciągi"],
+    "poprawna": "B",
+    "tresc": "Ciąg \\((a_n)\\) jest określony dla każdej liczby naturalnej \\(n\\geq 1\\). Suma \\(n\\) początkowych wyrazów tego ciągu wyraża się wzorem \\(S_n=n^2+2n\\) dla każdej liczby naturalnej \\(n\\geq 1\\). Trzeci wyraz ciągu \\((a_n)\\) jest równy",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$5$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$7$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$13$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$15$"
+      }
+    ]
+  },
+  {
+    "id": "z0063",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 14,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["ciągi"],
+    "poprawna": "A",
+    "tresc": "Dany jest ciąg geometryczny \\((a_n)\\) określony dla każdej liczby naturalnej \\(n\\geq 1\\), w którym \\(a_2=2\\) oraz \\(a_5=54\\). Iloraz ciągu \\((a_n)\\) jest równy",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$3$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$9$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "\\(\\dfrac{5}{3}\\)"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$27$"
       }
     ]
   }
