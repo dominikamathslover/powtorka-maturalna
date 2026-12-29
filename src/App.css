@@ -52,11 +52,20 @@ h2,
   transition: all 0.2s ease;
 }
 
+.katex .msupsub,
 .katex .root {
-  font-size: 0.7em;
   position: relative;
+  font-size: 0.7em;
+}
+
+.katex .root {
   left: 0.7em;
   top: -0.2em;
+}
+
+.katex .msupsub {
+  left: 0.1em;
+  top: -0.1em;
 }
 
 /* .katex .mfrac {
@@ -226,4 +235,44 @@ h2,
 .btn:disabled {
   background-color: gray;
   cursor: default;
+}
+
+.bledne-zadanie {
+  background-color: #a8c9b03a;
+  border-radius: 1em;
+  padding: 1.5em;
+  margin: 0;
+  text-align: start;
+  line-height: 2;
+}
+
+.poprawna-odpowiedz {
+  font-family: var(--font-text);
+  text-align: center;
+  font-weight: 800;
+  font-size: 1.2em;
+  color: #0a4070;
+  padding: 1em;
+}
+.title-wynik {
+  margin: 0em;
+}
+
+.title-bledne {
+  margin: 2em 0 0;
+}
+
+.wynik-testu {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1em;
+  margin: 0 auto;
+  width: 30%;
+  background-color: var(--color-vanilla);
+  padding: 1.5em;
+  box-shadow: 1px 1px 2px black;
+  font-size: 1em;
+  text-shadow: 1px 1px 3px white;
 }
