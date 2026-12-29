@@ -7,6 +7,9 @@ export default function Task({ item, selected, onSelect }) {
 
   return (
     <li>
+      <p>
+        [Zad.{item.numer_zadania}-{item.miesiac}.{item.rok}]
+      </p>
       <Latex className="math">{item.tresc}</Latex>
 
       <div className="img-container">
