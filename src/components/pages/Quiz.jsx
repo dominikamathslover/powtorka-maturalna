@@ -22,7 +22,7 @@ export default function Quiz() {
 
   function createTest(zadania, dzialTestu = null) {
     const shuffled = shuffleFisherYates(zadania);
-    setTasks(shuffled.slice(0, 5));
+    setTasks(zadania.slice(0, 80));
     setTestDzial(dzialTestu);
     setSelected({});
     setIsFinished(false);

@@ -20,11 +20,11 @@ export default function Task({ item, selected, onSelect, num }) {
         )}
       </div>
 
-      <div className="tymczasowe-do-spr-odp">
+      {/* <div className="tymczasowe-do-spr-odp">
         <div>Poprawna : {item.poprawna}</div>
         <div>Poprawna stwierdzenia: {item?.stwierdzenia?.[0]?.poprawna}</div>
         <div>Poprawna stwierdzenia: {item?.stwierdzenia?.[1]?.poprawna}</div>
-      </div>
+      </div> */}
 
       <div className="answers">
         {item.odpowiedzi?.map((odp) => (
