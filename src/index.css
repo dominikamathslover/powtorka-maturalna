@@ -52,7 +52,15 @@ nav {
 }
 
 main {
-  max-width: 900px;
+  padding-top: 0.5rem;
+  max-width: 800px;
+  width: 80%;
   margin: 0 auto;
   text-align: center;
+  overflow: auto;
+}
+
+h2,
+h1 {
+  margin: 0;
 }
