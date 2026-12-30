@@ -119,9 +119,10 @@ export default function Quiz() {
         <Result score={score} tasks={tasks} isCorrect={isCorrect} />
       )}
       {!isFinished && (
-        <ol className="questions">
-          {tasks.map((item) => (
+        <section className="questions">
+          {tasks.map((item, index) => (
             <Task
+              num={index + 1}
               key={item.id}
               item={item}
               selected={selected}
@@ -130,7 +131,7 @@ export default function Quiz() {
               }
             />
           ))}
-        </ol>
+        </section>
       )}
 
       {tasks.length > 0 && !isFinished && (

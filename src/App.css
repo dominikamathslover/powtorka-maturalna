@@ -2,8 +2,11 @@
 .questions {
   display: flex;
   flex-direction: column;
-  text-align: left;
-  padding: 0.5em 3em;
+  text-align: center;
+}
+
+.answers {
+  padding: 0.8em;
 }
 
 .questions {
@@ -45,9 +48,9 @@ h2,
   padding: 0.7em;
   background-color: var(--color-vanilla);
   border-radius: 0.5em;
-  width: 60%;
+  width: 80%;
   box-shadow: 2px 2px 1px rgba(250, 128, 114, 0.566);
-  min-width: 250px;
+  min-width: 200px;
   font-size: 0.8em;
   transition: all 0.2s ease;
 }
@@ -226,7 +229,7 @@ h2,
 
 .stats-wyniki-testow {
   margin: 1em auto;
-  width: 80%;
+  width: 95%;
 }
 
 .stats-wyniki-testow-ogolne {
@@ -293,10 +296,14 @@ h2,
   margin-top: 3rem;
 }
 
-.wynik-ogolny {
-  font-weight: 800;
-}
-
 progress {
   width: 6em;
+}
+
+.wyniki-ogolne {
+  margin: 1em 0;
+}
+
+.wyniki-ogolne-lista {
+  margin: 2em 0;
 }

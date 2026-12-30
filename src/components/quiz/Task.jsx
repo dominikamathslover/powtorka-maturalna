@@ -2,14 +2,12 @@ import Latex from "react-latex-next";
 import AnswerOption from "./AnswerOption";
 import Statement from "./Statement";
 
-export default function Task({ item, selected, onSelect }) {
+export default function Task({ item, selected, onSelect, num }) {
   const key = item.id;
 
   return (
-    <li>
-      <p>
-        [Zad.{item.numer_zadania}-{item.miesiac}.{item.rok}]
-      </p>
+    <div>
+      <h3>Zadanie {num}. </h3>
       <Latex className="math">{item.tresc}</Latex>
 
       <div className="img-container">
@@ -28,7 +26,7 @@ export default function Task({ item, selected, onSelect }) {
         <div>Poprawna stwierdzenia: {item?.stwierdzenia?.[1]?.poprawna}</div>
       </div>
 
-      <div className="answers odpowiedzi">
+      <div className="answers">
         {item.odpowiedzi?.map((odp) => (
           <AnswerOption
             key={odp.oznaczenie}
@@ -40,9 +38,6 @@ export default function Task({ item, selected, onSelect }) {
             <Latex>{odp.tresc}</Latex>
           </AnswerOption>
         ))}
-      </div>
-
-      <div className="answers">
         {item.stwierdzenia?.map((s, si) => {
           const sKey = `${key}-${si}`;
 
@@ -57,6 +52,6 @@ export default function Task({ item, selected, onSelect }) {
           );
         })}
       </div>
-    </li>
+    </div>
   );
 }
