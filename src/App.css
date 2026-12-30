@@ -141,7 +141,6 @@ h2,
   justify-content: center;
   align-items: center;
   flex-wrap: wrap balance;
-  width: 80%;
 }
 
 .dzial,
@@ -227,9 +226,22 @@ h2,
 
 .stats-wyniki-testow {
   margin: 1em auto;
-  width: 70%;
+  width: 80%;
+}
+
+.stats-wyniki-testow-ogolne {
   display: flex;
   justify-content: space-between;
+}
+
+.stats-wyniki-szczegolowe {
+  display: grid;
+  grid-template-columns: 3fr auto 1fr;
+  width: 100%;
+}
+
+.stats-wyniki-testow span {
+  margin: 0;
 }
 
 .btn:disabled {
@@ -275,4 +287,16 @@ h2,
   box-shadow: 1px 1px 2px black;
   font-size: 1em;
   text-shadow: 1px 1px 3px white;
+}
+
+.wyniki-szczegolowe {
+  margin-top: 3rem;
+}
+
+.wynik-ogolny {
+  font-weight: 800;
+}
+
+progress {
+  width: 6em;
 }
