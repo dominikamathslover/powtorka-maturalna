@@ -783,7 +783,7 @@
   {
     "id": "z0024",
     "typ": "zadanie_maturalne",
-    "rok": 2024,
+    "rok": 2025,
     "miesiac": "sierpień",
     "numer_zadania": 27,
     "punktacja": {
@@ -817,7 +817,7 @@
   {
     "id": "z0025",
     "typ": "zadanie_maturalne",
-    "rok": 2024,
+    "rok": 2025,
     "miesiac": "sierpień",
     "numer_zadania": 28,
     "punktacja": {
@@ -2143,6 +2143,630 @@
       {
         "oznaczenie": "D",
         "tresc": "$27$"
+      }
+    ]
+  },
+  {
+    "id": "z0064",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 16,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["trygonometria"],
+    "poprawna": "B",
+    "tresc": "Kąt \\(\\alpha\\) jest ostry oraz \\(\\cos\\alpha=\\dfrac{24}{25}\\). Tangens kąta \\(\\alpha\\) jest równy",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "\\(\\dfrac{7}{18}\\)"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "\\(\\dfrac{7}{24}\\)"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "\\(\\dfrac{7}{25}\\)"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "\\(\\dfrac{18}{25}\\)"
+      }
+    ]
+  },
+  {
+    "id": "z0065",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 17,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["trygonometria", "geometria płaska"],
+    "poprawna": "B",
+    "tresc": "W trójkącie prostokątnym \\(ABC\\) sinus kąta \\(CAB\\) jest równy \\(\\dfrac{3}{5}\\), a przeciwprostokątna \\(AB\\) jest o \\(8\\) dłuższa od przyprostokątnej \\(BC\\). Długość przeciwprostokątnej \\(AB\\) tego trójkąta jest równa",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$18$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$20$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$24$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$25$"
+      }
+    ]
+  },
+  {
+    "id": "z0066",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 18,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["trygonometria", "geometria płaska"],
+    "poprawna": "A",
+    "tresc": "Dany jest trójkąt \\(ABC\\), w którym \\(|AB|=5\\), \\(|AC|=2\\) oraz \\(\\cos|\\sphericalangle BAC|=\\dfrac{3}{5}\\). Długość boku \\(BC\\) tego trójkąta jest równa",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "\\(\\sqrt{17}\\)"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "\\(\\sqrt{23}\\)"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "\\(\\sqrt{35}\\)"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "\\(\\sqrt{41}\\)"
+      }
+    ]
+  },
+  {
+    "id": "z0067",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 19,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["geometria płaska"],
+    "poprawna": "C",
+    "tresc": "Punkty \\(K\\), \\(L\\) oraz \\(M\\) leżą na okręgu o środku w punkcie \\(S\\). Miara kąta \\(KSM\\) jest równa \\(160^\\circ\\) (zobacz rysunek). Miara kąta wpisanego \\(KLM\\) jest równa",
+    "img": {
+      "src": "/images/2024/zadanie19sierpien2024.png",
+      "alt": "okrąg"
+    },
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$80^\\circ$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$90^\\circ$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$100^\\circ$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$110^\\circ$"
+      }
+    ]
+  },
+  {
+    "id": "z0068",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 22,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["funkcja liniowa", "geometria analityczna"],
+    "poprawna": "D",
+    "tresc": "W kartezjańskim układzie współrzędnych \\((x,y)\\) proste \\(k\\) oraz \\(l\\) są określone równaniami \\(k:\\ y=(3m-2)x-2\\) oraz \\(l:\\ y=(2m+4)x+2\\). Proste \\(k\\) oraz \\(l\\) są równoległe, gdy liczba \\(m\\) jest równa",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$-6$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$-2$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$2$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$6$"
+      }
+    ]
+  },
+  {
+    "id": "z0069",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 23,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["geometria analityczna"],
+    "poprawna": "A",
+    "tresc": "W kartezjańskim układzie współrzędnych \\((x,y)\\) odcinek o końcach \\(A=(-4,7)\\) oraz \\(B=(6,-1)\\) jest średnicą okręgu \\(\\mathcal{O}\\). Okrąg \\(\\mathcal{O}\\) jest określony równaniem",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "\\((x-1)^2+(y-3)^2=41\\)"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "\\((x-5)^2+(y+4)^2=41\\)"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "\\((x-1)^2+(y+3)^2=41\\)"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "\\((x-5)^2+(y-4)^2=41\\)"
+      }
+    ]
+  },
+  {
+    "id": "z0070",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 24,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["geometria przestrzenna"],
+    "poprawna": "C",
+    "tresc": "Liczba wszystkich ścian ostrosłupa prawidłowego jest równa \\(12\\). Liczba wszystkich wierzchołków tego ostrosłupa jest równa",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$10$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$11$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$12$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$13$"
+      }
+    ]
+  },
+  {
+    "id": "z0071",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 25,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["geometria przestrzenna"],
+    "poprawna": "A",
+    "tresc": "Długości trzech wychodzących z jednego wierzchołka krawędzi prostopadłościanu są trzema kolejnymi liczbami naturalnymi parzystymi. Najdłuższa krawędź tego prostopadłościanu ma długość \\(10\\). Pole powierzchni całkowitej tego prostopadłościanu jest równe",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$376$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$466$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$480$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$720$"
+      }
+    ]
+  },
+  {
+    "id": "z0072",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 26,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["geometria przestrzenna", "trygonometria"],
+    "poprawna": "C",
+    "tresc": "Dany jest prostopadłościan \\(ABCDEFGH\\), w którym podstawy \\(ABCD\\) i \\(EFGH\\) są kwadratami o boku długości \\(6\\). Przekątna \\(BH\\) tego prostopadłościanu tworzy z przekątną \\(AH\\) ściany bocznej \\(ADHE\\) kąt o mierze \\(30^\\circ\\) (zobacz rysunek). Przekątna \\(BH\\) tego prostopadłościanu ma długość równą",
+    "img": {
+      "src": "/images/2024/zadanie26sierpien2024.png",
+      "alt": "prostopadloscian"
+    },
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "\\(4\\sqrt{3}\\)"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "\\(6\\sqrt{3}\\)"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$12$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "\\(12\\sqrt{2}\\)"
+      }
+    ]
+  },
+  {
+    "id": "z0073",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 27,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["kombinatoryka i rachunek prawdopodobieństwa"],
+    "poprawna": "C",
+    "tresc": "Wszystkich liczb naturalnych dwucyfrowych, w których zapisie dziesiętnym cyfra dziesiątek jest o \\(3\\) większa od cyfry jedności, jest",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$3$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$6$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$7$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$13$"
+      }
+    ]
+  },
+  {
+    "id": "z0074",
+    "typ": "zadanie_maturalne",
+    "rok": 2024,
+    "miesiac": "sierpień",
+    "numer_zadania": 28,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["statystyka"],
+    "poprawna": "B",
+    "tresc": "W tabeli zestawiono liczbę punktów uzyskanych przez \\(32\\) uczniów pewnej klasy za rozwiązanie jednego z zadań testu z matematyki.\n\n\\[\\begin{array}{|l|c|c|c|c|c|c|}\\hline \\text{Liczba punktów} & 0 & 1 & 2 & 3 & 4 & 5 \\\\ \\hline \\text{Liczba uczniów} & 2 & 2 & 5 & 6 & 11 & 6 \\\\ \\hline \\end{array}\\]\n\nŚrednia arytmetyczna liczby punktów uzyskanych za rozwiązanie tego zadania przez uczniów tej klasy jest równa",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "$2{,}5$"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$3{,}25$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$3{,}31$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$4$"
+      }
+    ]
+  },
+  {
+    "id": "z0075",
+    "typ": "zadanie_maturalne",
+    "rok": 2023,
+    "miesiac": "sierpień",
+    "numer_zadania": 1,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["wartość bezwzględna", "równania i nierówności"],
+    "poprawna": "D",
+    "tresc": "Dana jest nierówność \\(|x-5|<2\\). Na którym rysunku poprawnie zaznaczono na osi liczbowej zbiór wszystkich liczb rzeczywistych spełniających powyższą nierówność?",
+    "img": {
+      "src": "/images/2023/zadanie1sierpien2023.png",
+      "alt": "prostopadloscian"
+    },
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "A"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "B"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "C"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "D"
+      }
+    ]
+  },
+  {
+    "id": "z0076",
+    "typ": "zadanie_maturalne",
+    "rok": 2023,
+    "miesiac": "sierpień",
+    "numer_zadania": 2,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["liczby i potęgi"],
+    "poprawna": "D",
+    "tresc": "Liczba \\(3\\sqrt{45}-\\sqrt{20}\\) jest równa",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "\\((7\\cdot 5)^{\\frac{1}{2}}\\)"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "\\(5^{\\frac{1}{2}}\\)"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$7$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "\\(7\\cdot 5^{\\frac{1}{2}}\\)"
+      }
+    ]
+  },
+  {
+    "id": "z0077",
+    "typ": "zadanie_maturalne",
+    "rok": 2023,
+    "miesiac": "sierpień",
+    "numer_zadania": 3,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["logarytmy"],
+    "poprawna": "A",
+    "tresc": "Liczba \\(\\log_{25}1-\\dfrac{1}{2}\\log_{25}5\\) jest równa",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "\\(-\\dfrac{1}{4}\\)"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "\\(-\\dfrac{1}{2}\\)"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "\\(\\dfrac{1}{4}\\)"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "\\(\\dfrac{1}{2}\\)"
+      }
+    ]
+  },
+  {
+    "id": "z0078",
+    "typ": "zadanie_maturalne",
+    "rok": 2023,
+    "miesiac": "sierpień",
+    "numer_zadania": 5,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["liczby i potęgi"],
+    "poprawna": "A",
+    "tresc": "Wartość wyrażenia \\(\\dfrac{3^{-1}}{\\left(-\\dfrac{1}{9}\\right)^{-2}}\\cdot 81\\) jest równa",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "\\(\\dfrac{1}{3}\\)"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "\\(-\\dfrac{1}{3}\\)"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$3$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "$-3$"
+      }
+    ]
+  },
+  {
+    "id": "z0079",
+    "typ": "zadanie_maturalne",
+    "rok": 2023,
+    "miesiac": "sierpień",
+    "numer_zadania": 6,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["liczby i potęgi"],
+    "poprawna": "B",
+    "tresc": "Wartość wyrażenia \\((2-\\sqrt{3})^2-(\\sqrt{3}-2)^2\\) jest równa",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "\\(-2\\sqrt{3}\\)"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "$0$"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "$6$"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "\\(8\\sqrt{3}\\)"
+      }
+    ]
+  },
+  {
+    "id": "z0080",
+    "typ": "zadanie_maturalne",
+    "rok": 2023,
+    "miesiac": "sierpień",
+    "numer_zadania": 7,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["równania i nierówności"],
+    "poprawna": "C",
+    "tresc": "Dla każdej liczby rzeczywistej \\(x\\) różnej od \\(0\\) wartość wyrażenia $$\\left(\\dfrac{1}{2x}-x\\right)$$ jest równa wartości wyrażenia",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "\\(\\dfrac{1}{x}\\)"
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "\\(\\dfrac{1-x}{2x}\\)"
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "\\(\\dfrac{1-2x^2}{2x}\\)"
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "\\(-\\dfrac{1}{2x}\\)"
+      }
+    ]
+  },
+  {
+    "id": "z0081",
+    "typ": "zadanie_maturalne",
+    "rok": 2023,
+    "miesiac": "sierpień",
+    "numer_zadania": 8,
+    "punktacja": {
+      "minimum": 0,
+      "maksimum": 1
+    },
+    "przedmiot": "matematyka",
+    "poziom": "podstawowy",
+    "dzialy": ["równania i nierówności"],
+    "poprawna": "B",
+    "tresc": "Równanie $$\\dfrac{(x^2-3x)(x^2+1)}{x^2-25}=0$$ w zbiorze liczb rzeczywistych ma dokładnie",
+    "odpowiedzi": [
+      {
+        "oznaczenie": "A",
+        "tresc": "jedno rozwiązanie."
+      },
+      {
+        "oznaczenie": "B",
+        "tresc": "dwa rozwiązania."
+      },
+      {
+        "oznaczenie": "C",
+        "tresc": "trzy rozwiązania."
+      },
+      {
+        "oznaczenie": "D",
+        "tresc": "cztery rozwiązania."
       }
     ]
   }
