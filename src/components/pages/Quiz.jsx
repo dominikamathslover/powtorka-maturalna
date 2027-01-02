@@ -99,7 +99,7 @@ export default function Quiz() {
       <button onClick={pickRandomTask} type="button" className="btn btn-test">
         Poziom podstawowy
       </button>
-      <button onClick={pickRandomTask} type="button" className="btn btn-test">
+      <button disabled="true" type="button" className="btn btn-test">
         Poziom rozszerzony
       </button>
 
