@@ -16,7 +16,7 @@ function App() {
           <Route path="/test" element={<Quiz />} />
           <Route path="/zadania-otwarte" element={<OpenTask />} />
           <Route path="/statystyki" element={<Stats />} />
-          <Route path="/logowanie" element={<Login />} />
+          {/* <Route path="/logowanie" element={<Login />} /> */}
         </Route>
       </Routes>
     </>
