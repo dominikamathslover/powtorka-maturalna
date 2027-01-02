@@ -308,3 +308,9 @@ progress {
 .wyniki-ogolne-lista {
   margin: 2em 0;
 }
+
+.btn-link {
+  text-decoration: none;
+  display: block;
+  margin: 0.5em auto;
+}
