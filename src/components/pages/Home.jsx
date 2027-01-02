@@ -1,15 +1,15 @@
-import Dzialy from "../Dzialy";
+import { Link } from "react-router";
 
 export default function Home() {
   return (
     <main>
-      <h2 className="home-title">Wybierz dział </h2>
-      <Dzialy className="dzial-home" />
-      <h2 className="home-title">Wybierz poziom</h2>
-      <div className="poziomy">
-        <div className="poziom">Podstawowy</div>
-        <div className="poziom">Rozszerzony</div>
-      </div>
+      <h1 className="home-title">Wybierz kategorię zadań</h1>
+      <Link className="btn btn-link" to="/test">
+        Zadania zamknięte
+      </Link>
+      <Link className="btn btn-link" to="/zadania-otwarte">
+        Zadania otwarte
+      </Link>
     </main>
   );
 }

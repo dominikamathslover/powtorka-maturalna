@@ -1,5 +1,6 @@
 import Latex from "react-latex-next";
 import openTasks from "../../assets/zadania-otwarte.json";
+import zadaniaRozszerzone from "../../assets/zadania-otwarte-rozsz.json";
 import { useState } from "react";
 import Dzialy from "../Dzialy";
 import { useSearchParams } from "react-router";
@@ -10,19 +11,20 @@ export default function OpenTask() {
   const [searchParams] = useSearchParams();
   const dzial = searchParams.get("dzial");
 
-  function pickRandom3() {
+  function pickRandom3(tasks) {
     const zadania = dzial
-      ? openTasks.filter((zadanie) =>
+      ? tasks.filter((zadanie) =>
           zadanie.dzialy.includes(dzial.toLocaleLowerCase()),
         )
-      : openTasks;
+      : tasks;
     setSelected(shuffleFisherYates(zadania).slice(0, 3));
   }
 
   return (
     <main>
       <Dzialy className="dzial-zadania" />
-      <p>Tutaj przećwiczysz rozwiązywanie zadań otwartych.</p>
+      <h1 className="home-title"> Wybierz zadania otwarte</h1>
+      {/* <p>Tutaj przećwiczysz rozwiązywanie zadań otwartych.</p>
       <p>
         Jeśli interesuje Cię konkretny temat zaznacz jeden z działów powyżej.
       </p>
@@ -30,15 +32,21 @@ export default function OpenTask() {
         Zapisz swoje rozwiązania, w razie wątpliwości skontaktuj się ze swoim
         nauczycielem matematyki lub sprawdzaj je zgodnie z kluczem odpowiedzi
         CKE.
-      </p>
-      <button className="btn" onClick={pickRandom3}>
-        Wybierz zadania
+      </p> */}
+      <button className="btn" onClick={() => pickRandom3(openTasks)}>
+        Poziom podstawowy
+      </button>
+      <button className="btn" onClick={() => pickRandom3(zadaniaRozszerzone)}>
+        Poziom rozszerzony
       </button>
       <div className="questions">
         {selected &&
           selected.map((item, index) => (
             <div key={index} className="zadanie-otwarte">
-              <div className="numer-zadania">Zadanie {index + 1}.</div>{" "}
+              <div className="numer-zadania">
+                Zadanie {index + 1}. ({item.punktacja.minimum}-
+                {item.punktacja.maksimum})
+              </div>{" "}
               <Latex>{item.tresc}</Latex>
               <div className="img-container">
                 {item.img?.src && (

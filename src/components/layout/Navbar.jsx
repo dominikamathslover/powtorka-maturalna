@@ -20,9 +20,9 @@ export default function Navbar() {
       <NavLink to="/statystyki" className="nav-link">
         <ImStatsBars />
       </NavLink>
-      <NavLink to="/logowanie" className="nav-link">
+      {/* <NavLink to="/logowanie" className="nav-link">
         <FaUserCircle className="nav-icon" />
-      </NavLink>
+      </NavLink> */}
     </nav>
   );
 }

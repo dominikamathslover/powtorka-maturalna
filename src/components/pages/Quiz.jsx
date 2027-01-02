@@ -84,7 +84,8 @@ export default function Quiz() {
 
       {!isFinished && (
         <>
-          <p>
+          <h1 className="home-title">Wybierz zadania zamknięte</h1>
+          {/* <p>
             Zacznij swoje szybkie powtórki maturalne. Wybierz 5 losowych zadań i
             zaznacz odpowiedzi. Kiedy będziesz gotowy zatwierdź quiz, żeby
             sprawdzić poprawność swoich odpowiedzi.{" "}
@@ -92,12 +93,16 @@ export default function Quiz() {
           <p>
             Jeśli chcesz powtórzyć konkretny temat zawęż wybór zadań klikając
             wybrany przez siebie dział.{" "}
-          </p>
+          </p> */}
         </>
       )}
       <button onClick={pickRandomTask} type="button" className="btn btn-test">
-        Wybierz zadania
+        Poziom podstawowy
       </button>
+      <button onClick={pickRandomTask} type="button" className="btn btn-test">
+        Poziom rozszerzony
+      </button>
+
       <button
         onClick={pickWrongTasks}
         type="button"
