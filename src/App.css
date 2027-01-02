@@ -314,3 +314,12 @@ progress {
   display: block;
   margin: 0.5em auto;
 }
+
+.main-home {
+  display: grid;
+  grid-template-rows: 3fr 1fr;
+}
+
+.home-bottom {
+  margin-top: auto;
+}
